@@ -1,0 +1,31 @@
+// Mini Project Requirenments....
+
+1). Create Register page 
+  - with field like Usename, name, email, password, age..
+  - i want password is Encrypted 
+  - After Registration using JWT Login User
+
+2). Create Login page
+  - Login User Based on Registration 
+  - After Login Redirect on Profile Page and Add JWT Cookie
+
+3). Create Profile Page
+  - cerate One Textarea by which we can create Post..
+  - show All Post on Profile page which is created by that particular User
+  - Add Like Post Functionality
+  - Add Edit Post Functionality
+  - Add Delete Post Functionality
+  - on Click of Edit Post Redirect on Edit Page with Id of Particular Post
+
+4). Upload Image
+  - Add Image of That particular User on Profile Page Using Multer
+
+
+// Require Libraries and Other pacjages
+ - Express
+ - mongoose 
+ - cookie-parser
+ - Bcrypt
+ - JesonWebToken
+ - Multer
+ - Ejs
